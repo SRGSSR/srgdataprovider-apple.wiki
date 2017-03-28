@@ -1,1 +1,1 @@
-Welcome to the srgdataprovider-ios wiki!
+This is the SRG Data Provider wiki, which provides various information not specific to a library version. Usual version-specific documentation is bundled with the project in the `Documentation` directory.
