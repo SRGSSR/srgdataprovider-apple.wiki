@@ -1,6 +1,3 @@
-App Transport Security
-======================
-
 App Transport Security (ATS) will be required in the future when shipping iOS applications. For more information about ATS, please refer to the [official documentation](https://developer.apple.com/library/content/documentation/General/Reference/InfoPlistKeyReference/Articles/CocoaKeys.html#//apple_ref/doc/uid/TP40009251-SW33).
 
 For proper use of the SRG SSR data provider library, here is the current HTTPS support matrix for SRG SSR services and the domains which still must be excluded:
