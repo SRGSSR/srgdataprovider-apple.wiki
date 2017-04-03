@@ -1,6 +1,3 @@
-Channel information
-===================
-
 Channel information retrieval conforms to a simple general rule valid for all business units, but is still somewhat tricky since RSI and RTS provide additional non-standard rules which can be misleading.
 
 ## General rule
