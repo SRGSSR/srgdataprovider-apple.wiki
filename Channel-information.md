@@ -9,7 +9,7 @@ Channel information is retrieved using the following data provider methods:
 
 **As a general rule working for all business units, you should request main channel information using the channel uid**, which is available from the `SRGChannel` objects of an `SRGMedia` or `SRGMediaComposition`.
 
-For SRF regional radios, use the media uid as livestream uid to get the correct regional channel information (this also works if the media is actually a main channel).
+For SRF regional radios, use the media uid as livestream uid to get the correct regional channel information (this also works if the media is actually a main channel). For all other business units, simply set the livestream uid to `nil`.
 
 #### Remark
 
