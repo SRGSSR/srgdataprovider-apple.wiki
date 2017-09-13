@@ -5,4 +5,4 @@ For proper use of the SRG SSR data provider library, here is the current HTTPS s
 | | SRF | RTS | RSI | RTR | SWI |
 | --- | --- | --- | --- | --- | --- |
 | Status | Not full HTTPS | Not full HTTPS | Not full HTTPS | Not full HTTPS | Not full HTTPS |
-| Domains to exclude | srfcdn.ch<br />srf.ch<br />akamaihd.net<br />swisstxt.ch<br />srg-ssr.ch | rts.ch<br />akamaihd.net<br />swisstxt.ch<br />srg-ssr.ch | rsi.ch<br />akamaihd.net<br />swisstxt.ch<br />srg-ssr.ch | rtr.ch<br /> srfcdn.ch<br />srf.ch<br />akamaihd.net<br />swisstxt.ch<br />srg-ssr.ch | swissinfo.ch<br />akamaihd.net<br />srg-ssr.ch |
+| Domains to exclude | srfcdn.ch<br />srf.ch<br />akamaihd.net<br />akamaihd-staging.net<br />swisstxt.ch<br />srg-ssr.ch | rts.ch<br />akamaihd.net<br />akamaihd-staging.net<br />swisstxt.ch<br />srg-ssr.ch | rsi.ch<br />akamaihd.net<br />akamaihd-staging.net<br />swisstxt.ch<br />srg-ssr.ch | rtr.ch<br /> srfcdn.ch<br />srf.ch<br />akamaihd.net<br />akamaihd-staging.net<br />swisstxt.ch<br />srg-ssr.ch | swissinfo.ch<br />akamaihd.net<br />akamaihd-staging.net<br />srg-ssr.ch |
