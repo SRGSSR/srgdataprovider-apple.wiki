@@ -2,10 +2,7 @@ Channel information retrieval conforms to a simple general rule valid for all bu
 
 ## General rule
 
-Channel information is retrieved using the following data provider methods:
-
-* For TV channels: `-[SRGDataProvider tvChannelWithUid:completionBlock:]`.
-* For radio channels: `-[SRGDataProvider radioChannelWithUid:livestreamUid:completionBlock:]`.
+Channel information is retrieved using dedicated TV and radio channel requests expecting `uid` parameters.
 
 **As a general rule working for all business units, you should request main channel information using the channel uid**, which is available from the `SRGChannel` objects of an `SRGMedia` or `SRGMediaComposition`.
 
